@@ -1,0 +1,1 @@
+# leukerbad-parking-map
