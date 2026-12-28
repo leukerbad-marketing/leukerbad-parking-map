@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <title>Parkieren in Leukerbad</title>
+  <link rel="stylesheet" href="vendor/leaflet.css"><link rel="stylesheet" href="vendor/markercluster.css"><link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/leaflet.js"></script><script defer src="vendor/markercluster.js"></script><script type="module" src="app.js"></script>
+</head>
+<body>
+<main class="widget" aria-labelledby="title">
+  <header class="header"><div><p class="eyebrow">Leukerbad</p><h1 id="title">Dein Parkplatz im Überblick</h1></div><span class="parking-sign" aria-hidden="true">P</span></header>
+  <div class="tools">
+    <label class="search"><span class="sr-only">Parkplatz suchen</span><input id="search" type="search" placeholder="Parkplatz suchen …" autocomplete="off"></label>
+    <div class="filters" role="group" aria-label="Parkplätze filtern"><button type="button" data-filter="all" aria-pressed="true">Alle</button><button type="button" data-filter="ev" aria-pressed="false">Mit Ladestation</button><button type="button" data-filter="indoor" aria-pressed="false">Überdacht</button></div>
+  </div>
+  <div id="feedback" class="feedback" role="status" aria-live="polite">Parkplätze werden geladen …</div>
+  <div class="content">
+    <aside class="sidebar" aria-label="Liste der Parkplätze"><div id="list" class="list" aria-busy="true"></div></aside>
+    <section class="map-wrap" aria-label="Parkplatzkarte"><div id="map" aria-label="Karte mit Parkplätzen in Leukerbad"></div><button id="extent" class="extent" type="button">Alle anzeigen</button><p id="map-notice" class="map-notice" role="status" hidden></p></section>
+  </div>
+  <footer><span>Angaben aus LeukerbaDB · Keine Live-Belegung</span><span id="loaded"></span><button id="retry" type="button">Aktualisieren</button></footer>
+  <noscript>Bitte JavaScript aktivieren, um die Karte anzuzeigen.</noscript>
+</main>
+</body></html>
